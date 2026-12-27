@@ -24,7 +24,7 @@
       <a class="nav-link" href="#memories">时光胶囊</a>
       <a class="nav-link" href="#wishes">许愿星河</a>
       <a class="nav-link" href="#lab">烟花实验室</a>
-      <a class="nav-link" href="#regions">三地文化</a>
+      <a class="nav-link" href="#regions">世界城市</a>
     </nav>
     <div class="header-actions">
       <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
@@ -42,30 +42,46 @@
         <h1><span class="year-text">2027</span><span class="title-orbit" aria-hidden="true"></span></h1>
         <div class="hero-subtitle"><span></span>新年星河<span></span></div>
         <p class="hero-description">把过去交给星光，把未来写进宇宙。<br>愿每一个认真生活的你，都能抵达心中的远方。</p>
-        <div class="global-clock-grid" aria-label="按英文城市名称排序：北京、东京和华盛顿当地时间与跨年倒计时">
+        <div class="global-clock-grid" aria-label="八座城市当地时间与跨年倒计时，按英文名称 A 到 Z 排序">
           <article class="global-clock-card" data-city="beijing">
             <div class="clock-card-top"><span class="city-flag">🇨🇳</span><span class="city-name">北京 <small>Beijing</small></span><span class="zone-name">CST · UTC+8</span></div>
-            <time class="city-clock" id="clock-beijing">--:--:--</time>
-            <div class="city-date" id="date-beijing">正在同步当地时间</div>
-            <div class="city-countdown-label">迎接 2027 还有</div>
-            <div class="city-countdown" id="city-countdown-beijing">--天 --:--:--</div>
-            <div class="city-status" id="status-beijing">等待新年</div>
+            <time class="city-clock" id="clock-beijing">--:--:--</time><div class="city-date" id="date-beijing">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-beijing">--天 --:--:--</div><div class="city-status" id="status-beijing">等待新年</div>
+          </article>
+          <article class="global-clock-card" data-city="berlin">
+            <div class="clock-card-top"><span class="city-flag">🇩🇪</span><span class="city-name">柏林 <small>Berlin</small></span><span class="zone-name">CET · UTC+1</span></div>
+            <time class="city-clock" id="clock-berlin">--:--:--</time><div class="city-date" id="date-berlin">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-berlin">--天 --:--:--</div><div class="city-status" id="status-berlin">等待新年</div>
+          </article>
+          <article class="global-clock-card" data-city="london">
+            <div class="clock-card-top"><span class="city-flag">🇬🇧</span><span class="city-name">伦敦 <small>London</small></span><span class="zone-name">GMT · UTC+0</span></div>
+            <time class="city-clock" id="clock-london">--:--:--</time><div class="city-date" id="date-london">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-london">--天 --:--:--</div><div class="city-status" id="status-london">等待新年</div>
+          </article>
+          <article class="global-clock-card" data-city="moscow">
+            <div class="clock-card-top"><span class="city-flag">🇷🇺</span><span class="city-name">莫斯科 <small>Moscow</small></span><span class="zone-name">MSK · UTC+3</span></div>
+            <time class="city-clock" id="clock-moscow">--:--:--</time><div class="city-date" id="date-moscow">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-moscow">--天 --:--:--</div><div class="city-status" id="status-moscow">等待新年</div>
+          </article>
+          <article class="global-clock-card" data-city="paris">
+            <div class="clock-card-top"><span class="city-flag">🇫🇷</span><span class="city-name">巴黎 <small>Paris</small></span><span class="zone-name">CET · UTC+1</span></div>
+            <time class="city-clock" id="clock-paris">--:--:--</time><div class="city-date" id="date-paris">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-paris">--天 --:--:--</div><div class="city-status" id="status-paris">等待新年</div>
+          </article>
+          <article class="global-clock-card" data-city="sydney">
+            <div class="clock-card-top"><span class="city-flag">🇦🇺</span><span class="city-name">悉尼 <small>Sydney</small></span><span class="zone-name">AEDT · UTC+11</span></div>
+            <time class="city-clock" id="clock-sydney">--:--:--</time><div class="city-date" id="date-sydney">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-sydney">--天 --:--:--</div><div class="city-status" id="status-sydney">等待新年</div>
           </article>
           <article class="global-clock-card" data-city="tokyo">
             <div class="clock-card-top"><span class="city-flag">🇯🇵</span><span class="city-name">东京 <small>Tokyo</small></span><span class="zone-name">JST · UTC+9</span></div>
-            <time class="city-clock" id="clock-tokyo">--:--:--</time>
-            <div class="city-date" id="date-tokyo">正在同步当地时间</div>
-            <div class="city-countdown-label">迎接 2027 还有</div>
-            <div class="city-countdown" id="city-countdown-tokyo">--天 --:--:--</div>
-            <div class="city-status" id="status-tokyo">等待新年</div>
+            <time class="city-clock" id="clock-tokyo">--:--:--</time><div class="city-date" id="date-tokyo">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-tokyo">--天 --:--:--</div><div class="city-status" id="status-tokyo">等待新年</div>
           </article>
           <article class="global-clock-card" data-city="washington">
-            <div class="clock-card-top"><span class="city-flag">🇺🇸</span><span class="city-name">华盛顿 <small>Washington, D.C.</small></span><span class="zone-name">ET · New York</span></div>
-            <time class="city-clock" id="clock-washington">--:--:--</time>
-            <div class="city-date" id="date-washington">正在同步当地时间</div>
-            <div class="city-countdown-label">迎接 2027 还有</div>
-            <div class="city-countdown" id="city-countdown-washington">--天 --:--:--</div>
-            <div class="city-status" id="status-washington">等待新年</div>
+            <div class="clock-card-top"><span class="city-flag">🇺🇸</span><span class="city-name">华盛顿 <small>Washington, D.C.</small></span><span class="zone-name">ET · UTC−5</span></div>
+            <time class="city-clock" id="clock-washington">--:--:--</time><div class="city-date" id="date-washington">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div><div class="city-countdown" id="city-countdown-washington">--天 --:--:--</div><div class="city-status" id="status-washington">等待新年</div>
           </article>
         </div>
       </div>
@@ -87,22 +103,18 @@
       <section class="region-entry" id="regions" aria-labelledby="region-entry-title">
         <div class="region-entry-heading">
           <span class="eyebrow-line"></span>
-          <div><p>EXPLORE THREE NEW YEAR CULTURES</p><h2 id="region-entry-title">选择一座城市，走进它的新年</h2></div>
+          <div><p>EXPLORE EIGHT NEW YEAR CULTURES</p><h2 id="region-entry-title">选择一座城市，走进它的新年</h2></div>
           <span class="eyebrow-line"></span>
         </div>
-        <div class="region-entry-grid">
-          <a class="region-entry-card china-entry" href="china.html">
-            <span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🧧</span>
-            <span class="region-entry-copy"><strong>中国 · 北京</strong><small>元旦与春节文化的双重时间线</small><em>EXPLORE CHINA ↗</em></span>
-          </a>
-          <a class="region-entry-card japan-entry" href="japan.html">
-            <span class="region-entry-icon" aria-hidden="true">⛩</span>
-            <span class="region-entry-copy"><strong>日本 · 东京</strong><small>初诣、除夜之钟与新年料理</small><em>EXPLORE JAPAN ↗</em></span>
-          </a>
-          <a class="region-entry-card usa-entry" href="usa.html">
-            <span class="region-entry-icon" aria-hidden="true">✦</span>
-            <span class="region-entry-copy"><strong>美国 · 华盛顿</strong><small>倒数、烟花与新年愿望</small><em>EXPLORE THE U.S. ↗</em></span>
-          </a>
+        <div class="region-entry-grid region-entry-grid-eight">
+          <a class="region-entry-card china-entry" href="china.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇨🇳</span><span class="region-entry-copy"><strong>中国 · 北京</strong><small>元旦与春节文化的双重时间线</small><em>EXPLORE CHINA ↗</em></span></a>
+          <a class="region-entry-card germany-entry" href="germany.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇩🇪</span><span class="region-entry-copy"><strong>德国 · 柏林</strong><small>勃兰登堡门、除夕烟花与幸运符</small><em>EXPLORE GERMANY ↗</em></span></a>
+          <a class="region-entry-card uk-entry" href="uk.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇬🇧</span><span class="region-entry-copy"><strong>英国 · 伦敦</strong><small>大本钟、泰晤士河与午夜钟声</small><em>EXPLORE THE UK ↗</em></span></a>
+          <a class="region-entry-card russia-entry" href="russia.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇷🇺</span><span class="region-entry-copy"><strong>俄罗斯 · 莫斯科</strong><small>红场冬夜、新年树与家庭传统</small><em>EXPLORE RUSSIA ↗</em></span></a>
+          <a class="region-entry-card france-entry" href="france.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇫🇷</span><span class="region-entry-copy"><strong>法国 · 巴黎</strong><small>巴黎灯火、团聚晚餐与新年祝愿</small><em>EXPLORE FRANCE ↗</em></span></a>
+          <a class="region-entry-card australia-entry" href="australia.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇦🇺</span><span class="region-entry-copy"><strong>澳大利亚 · 悉尼</strong><small>夏日海港与跨年烟花</small><em>EXPLORE AUSTRALIA ↗</em></span></a>
+          <a class="region-entry-card japan-entry" href="japan.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇯🇵</span><span class="region-entry-copy"><strong>日本 · 东京</strong><small>初诣、除夜之钟与新年料理</small><em>EXPLORE JAPAN ↗</em></span></a>
+          <a class="region-entry-card usa-entry" href="usa.html"><span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🇺🇸</span><span class="region-entry-copy"><strong>美国 · 华盛顿</strong><small>倒数、烟花与新年愿望</small><em>EXPLORE THE U.S. ↗</em></span></a>
         </div>
       </section>
 

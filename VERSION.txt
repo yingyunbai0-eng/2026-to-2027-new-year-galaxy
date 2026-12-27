@@ -1,3 +1,3 @@
 2027 New Year Galaxy
-v1.3
-Immersive Regional Redesign
+Version: v1.4.0
+Release: Around the World — 8 cities

@@ -5,9 +5,14 @@
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const CITY_CONFIG = [
+    { id: 'beijing', name: '北京', english: 'BEIJING', zone: 'Asia/Shanghai', clock: 'clock-beijing', date: 'date-beijing', countdown: 'city-countdown-beijing', status: 'status-beijing' },
+    { id: 'berlin', name: '柏林', english: 'BERLIN', zone: 'Europe/Berlin', clock: 'clock-berlin', date: 'date-berlin', countdown: 'city-countdown-berlin', status: 'status-berlin' },
+    { id: 'london', name: '伦敦', english: 'LONDON', zone: 'Europe/London', clock: 'clock-london', date: 'date-london', countdown: 'city-countdown-london', status: 'status-london' },
+    { id: 'moscow', name: '莫斯科', english: 'MOSCOW', zone: 'Europe/Moscow', clock: 'clock-moscow', date: 'date-moscow', countdown: 'city-countdown-moscow', status: 'status-moscow' },
+    { id: 'paris', name: '巴黎', english: 'PARIS', zone: 'Europe/Paris', clock: 'clock-paris', date: 'date-paris', countdown: 'city-countdown-paris', status: 'status-paris' },
+    { id: 'sydney', name: '悉尼', english: 'SYDNEY', zone: 'Australia/Sydney', clock: 'clock-sydney', date: 'date-sydney', countdown: 'city-countdown-sydney', status: 'status-sydney' },
     { id: 'tokyo', name: '东京', english: 'TOKYO', zone: 'Asia/Tokyo', clock: 'clock-tokyo', date: 'date-tokyo', countdown: 'city-countdown-tokyo', status: 'status-tokyo' },
-    { id: 'washington', name: '华盛顿', english: 'WASHINGTON, D.C.', zone: 'America/New_York', clock: 'clock-washington', date: 'date-washington', countdown: 'city-countdown-washington', status: 'status-washington' },
-    { id: 'beijing', name: '北京', english: 'BEIJING', zone: 'Asia/Shanghai', clock: 'clock-beijing', date: 'date-beijing', countdown: 'city-countdown-beijing', status: 'status-beijing' }
+    { id: 'washington', name: '华盛顿', english: 'WASHINGTON, D.C.', zone: 'America/New_York', clock: 'clock-washington', date: 'date-washington', countdown: 'city-countdown-washington', status: 'status-washington' }
   ];
   const NEW_YEAR_PARTS = { year: 2027, month: 1, day: 1, hour: 0, minute: 0, second: 0 };
   const firedCities = new Set();
@@ -97,7 +102,7 @@
     const note = $('#countdown-note');
     if (!next) {
       ['days', 'hours', 'minutes', 'seconds'].forEach(id => $('#' + id).textContent = '00');
-      $('.countdown-caption').innerHTML = '<span class="tiny-star">✦</span> 三座城市，已经全部进入 2027 <span class="tiny-star">✦</span>';
+      $('.countdown-caption').innerHTML = '<span class="tiny-star">✦</span> 八座城市，已经全部进入 2027 <span class="tiny-star">✦</span>';
       note.textContent = '全球跨年庆典 · 2027 已经启程';
       return;
     }

@@ -2,7 +2,7 @@
 
 一个面向手机与桌面浏览器的静态跨年体验网站。首页呈现东京、华盛顿特区与北京的实时当地时间和 2027 倒计时；三个文化子页面分别介绍日本、美国与中国的新年习俗，并提供可参与的互动体验。
 
-## v1.3 — Immersive Regional Redesign
+## v1.3.1 — Immersive Regional Redesign
 
 本版本保留已通过设备实测的全球首页与 v1.2 互动逻辑，重点重设计三个国家子页面：
 
@@ -66,3 +66,10 @@ python -m http.server 8000
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+## v1.3.1 更新
+首页时钟和三个城市文化入口统一按照英文城市名称 A–Z 排序：Beijing → Tokyo → Washington, D.C.。
+
+
+## v1.4 — Around the World
+Eight destinations are listed alphabetically by English city name: Beijing, Berlin, London, Moscow, Paris, Sydney, Tokyo and Washington, D.C. Each destination has its own local-time countdown and cultural page.

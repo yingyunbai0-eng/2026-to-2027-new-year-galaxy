@@ -15,7 +15,14 @@
 .region-entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .region-entry-card{display:flex;align-items:center;gap:11px;text-align:left;min-height:78px;padding:12px 14px;border:1px solid rgba(205,219,255,.26);border-radius:14px;background:linear-gradient(145deg,rgba(19,36,68,.84),rgba(8,17,37,.82));backdrop-filter:blur(12px);transition:transform .2s,border-color .2s,box-shadow .2s}
 .region-entry-card:hover{transform:translateY(-3px);border-color:rgba(255,220,165,.72);box-shadow:0 12px 30px rgba(0,0,0,.22),0 0 22px rgba(255,211,145,.1)}
-.region-entry-icon{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border:1px solid rgba(245,211,157,.32);border-radius:50%;color:#f5d79f;font-size:22px;background:rgba(255,218,158,.07)}
+.region-entry-icon{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;min-width:35px;max-width:35px;overflow:hidden;white-space:nowrap;box-sizing:border-box;border:1px solid rgba(245,211,157,.32);border-radius:50%;color:#f5d79f;font-size:22px;background:rgba(255,218,158,.07)}
 .region-entry-copy{min-width:0}.region-entry-copy strong{display:block;color:#f5e7ce;font-size:11px;font-weight:600}.region-entry-copy small{display:block;color:#aebbd2;font-size:9px;line-height:1.45;margin-top:4px}.region-entry-copy em{display:block;color:#d9bd89;font-size:7px;letter-spacing:1.1px;font-style:normal;margin-top:6px}
 .japan-entry .region-entry-icon{color:#f3bd93}.usa-entry .region-entry-icon{color:#b7d5ff}.china-entry .region-entry-icon{color:#ffca83;font-family:var(--serif)}
 @media(max-width:650px){.region-entry{margin:17px auto 0}.region-entry-heading{gap:7px;margin-bottom:10px}.region-entry-heading .eyebrow-line{width:13px;margin:0}.region-entry-heading>div>p{font-size:7px;letter-spacing:1.5px}.region-entry-heading h2{font-size:13px;letter-spacing:1px}.region-entry-grid{grid-template-columns:1fr;gap:7px}.region-entry-card{min-height:62px;padding:9px 12px}.region-entry-icon{width:31px;height:31px;flex-basis:31px;font-size:18px}.region-entry-copy strong{font-size:11px}.region-entry-copy small{font-size:9px}.region-entry-copy em{display:none}}
+
+/* v1.4: eight-city responsive directory */
+.global-clock-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.region-entry-grid-eight { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.region-entry-grid-eight .region-entry-card { min-width: 0; }
+@media (max-width: 900px) { .region-entry-grid-eight { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .global-clock-grid { grid-template-columns: 1fr; } .region-entry-grid-eight { grid-template-columns: 1fr; } }

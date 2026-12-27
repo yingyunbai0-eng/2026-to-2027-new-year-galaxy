@@ -4,7 +4,12 @@
   const configs = {
     japan: { name: '东京', zone: 'Asia/Tokyo', label: 'JST · UTC+9' },
     usa: { name: '华盛顿特区', zone: 'America/New_York', label: 'Eastern Time' },
-    china: { name: '北京', zone: 'Asia/Shanghai', label: 'CST · UTC+8' }
+    china: { name: '北京', zone: 'Asia/Shanghai', label: 'CST · UTC+8' },
+    germany: { name: '柏林', zone: 'Europe/Berlin', label: 'CET · UTC+1' },
+    uk: { name: '伦敦', zone: 'Europe/London', label: 'GMT · UTC+0' },
+    russia: { name: '莫斯科', zone: 'Europe/Moscow', label: 'MSK · UTC+3' },
+    france: { name: '巴黎', zone: 'Europe/Paris', label: 'CET · UTC+1' },
+    australia: { name: '悉尼', zone: 'Australia/Sydney', label: 'AEDT · UTC+11' }
   };
   const key = document.body.dataset.region;
   const config = configs[key];
@@ -267,4 +272,24 @@
       } catch { showToast('复制暂不可用，请手动选择春联文字。'); }
     });
   }
+  // v1.4: lightweight cultural prompt interactions for the five added regions.
+  const genericMessages = {
+    uk: ['写下一件今年想勇敢开始的事。', '给远方的人送上一句新年祝福。', '为新的一年留一个值得期待的约定。'],
+    france: ['给新的一年写下一句美好愿望。', '想象一顿与重要的人共享的晚餐。', '为自己安排一次艺术与灵感之旅。'],
+    russia: ['写下一件想与家人分享的喜悦。', '为新的一年选择一个温暖的关键词。', '记下一项愿意坚持的计划。'],
+    germany: ['写下一件想认真完成的小目标。', '选一个象征好运的愿望送给自己。', '为新的一年安排一次新的探索。'],
+    australia: ['写下一场想去海边完成的冒险。', '为新的一年设定一个健康目标。', '记下一件想与朋友共同体验的事。']
+  };
+  if (genericMessages[key]) {
+    const button = $('#culture-action');
+    const grade = $('#fortune-grade'); const message = $('#fortune-message'); const advice = $('#fortune-advice');
+    if (button) button.addEventListener('click', () => {
+      const choices = genericMessages[key];
+      if (grade) grade.textContent = 'YOUR NEW YEAR PROMPT';
+      if (message) message.textContent = choices[Math.floor(Math.random() * choices.length)];
+      if (advice) advice.textContent = '把这句话写进计划，让愿望从一个小行动开始。';
+      showToast('愿这份新年灵感陪你开启新的旅程。');
+    });
+  }
+
 })();
