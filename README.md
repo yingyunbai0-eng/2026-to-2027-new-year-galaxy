@@ -1,102 +1,68 @@
 # 2027 · 新年星河 | New Year Galaxy
 
-> Current release: **v1.2 — Regional Experience Upgrade**
+一个面向手机与桌面浏览器的静态跨年体验网站。首页呈现东京、华盛顿特区与北京的实时当地时间和 2027 倒计时；三个文化子页面分别介绍日本、美国与中国的新年习俗，并提供可参与的互动体验。
 
-一个面向手机与桌面浏览器的全球跨年互动网页。首页提供东京、华盛顿特区与北京的时钟和跨年倒计时，并可进入日本、美国和中国的新年文化主题页面。
+## v1.3 — Immersive Regional Redesign
 
-> 设计概念图：[`concept-preview.png`](concept-preview.png)。这是视觉参考图，不是实际运行截图。
+本版本保留已通过设备实测的全球首页与 v1.2 互动逻辑，重点重设计三个国家子页面：
 
-## 在线体验
+- **日本 · 东京**：月夜富士山、鸟居与灯笼场景；重新编排除夜之钟、初诣、御节料理、门松与镜饼；保留御神签互动。
+- **美国 · 华盛顿特区**：国家广场、华盛顿纪念碑与国会大厦夜景；重新呈现午夜倒数、Auld Lang Syne、个人计划与社区庆祝；保留本地目标清单。
+- **中国 · 北京**：故宫宫殿、红灯笼与烟花场景；用两条时间线区分公历元旦与农历春节；保留春联生成与复制。
 
-启用 GitHub Pages 后，网站地址通常为：
+所有新增视觉均为仓库内 SVG/CSS，不依赖外部图片 CDN 或第三方运行时。互动数据保存在访客当前浏览器中。
 
-`https://<你的GitHub用户名>.github.io/<仓库名>/`
-
-## v1.2 升级内容
-
-- 三个文化页面增加各自的原创 SVG 夜景背景与主题动效。
-- 日本：御神签结果增加签运等级、祝福与行动建议。
-- 美国：按主题生成可执行的新年目标，支持本地保存、完成标记和删除。
-- 中国：按祝愿主题生成原创春联，支持复制分享。
-- 首页北京入口改用 🧧 图标，避免浏览器把单字“福”翻译成英文后撑破图标容器。
-- 对按钮焦点、移动端布局、无障碍提示和减少动态效果偏好作了补充。
-
-## 页面
-
-- `index.html`：全球首页、三地时钟与倒计时、烟花及互动入口。
-- `japan.html`：日本新年文化主题页。
-- `usa.html`：美国新年文化主题页。
-- `china.html`：中国新年文化主题页。
-
-## 本仓库文件布局
-
-本仓库采用**扁平目录结构**：HTML、CSS、JavaScript 和图标文件都放在仓库根目录。请不要只上传 HTML 文件，也不要把 CSS/JS 文件改名。
+## 文件结构
 
 ```text
-.
-├── index.html
-├── japan.html
-├── usa.html
-├── china.html
-├── style.css
-├── regions.css
-├── app.js
-├── region.js
-├── scene-japan.svg
-├── scene-usa.svg
-├── scene-china.svg
-├── favicon.svg
-├── concept-preview.png
-├── README.md
-├── CHANGELOG.md
-├── START-HERE.txt
-├── LICENSE
-└── .nojekyll
+index.html                 # 全球首页（保留 v1.2 已验收版本）
+japan.html                 # 日本文化页面（v1.3 重设计）
+usa.html                   # 美国文化页面（v1.3 重设计）
+china.html                 # 中国文化页面（v1.3 重设计）
+style.css                  # 全球首页样式
+regions.css                # 三个国家页面样式（v1.3）
+app.js                     # 全球首页交互
+region.js                  # 三地时间与国家页面互动
+scene-japan.svg            # 日本原创矢量场景
+scene-usa.svg              # 美国原创矢量场景
+scene-china.svg            # 中国原创矢量场景
+favicon.svg                # 站点图标
 ```
 
-## 本地运行
+> 当前 GitHub 仓库采用扁平根目录结构，因此 HTML/CSS/JS/SVG 文件都位于仓库根目录。不要把它们随意移动到子文件夹，除非同时更新资源引用路径。
 
-把 ZIP 完整解压后，在项目目录运行：
+## 本地预览
+
+在项目根目录运行：
 
 ```bash
 python -m http.server 8000
 ```
 
-然后访问 `http://localhost:8000`。也可以使用 VS Code 的 Live Server。
+然后打开 `http://localhost:8000`。
 
-## 发布到 GitHub Pages
+## GitHub Pages
 
-1. 将本 ZIP 解压。
-2. 进入解压后的 `2027-new-year-galaxy` 文件夹。
-3. 将**文件夹内的全部文件**上传到仓库根目录，保留此 README、LICENSE 和 `.nojekyll`。
-4. 在 GitHub 仓库打开 **Settings → Pages**。
-5. 在 **Build and deployment** 下选择 **Deploy from a branch**。
-6. Branch 选择 `main`，目录选择 `/(root)`，保存。
-7. 等待 GitHub Pages 部署完成，再打开页面给出的网址。
+仓库 Settings → Pages：
 
-## 时区说明
+- Source: Deploy from a branch
+- Branch: `main`
+- Folder: `/(root)`
 
-- 东京：`Asia/Tokyo`
-- 华盛顿特区：`America/New_York`
-- 北京：`Asia/Shanghai`
+保存后等待 Pages 部署完成。网站入口为：
 
-使用 IANA 时区标识计算当地时间，避免将华盛顿时间永久写死为 UTC−5。
+`https://yingyunbai0-eng.github.io/2026-to-2027-new-year-galaxy/`
 
-## 文化互动
+## 隐私说明
 
-- 日本页面：御神签风格的随机祝福体验（仅供互动，不代表真实神社签文）。
-- 美国页面：按学习、健康、关系或创造主题生成新年目标，并可在本机保存、标记完成或删除。
-- 中国页面：按祝愿主题生成原创春联，并复制分享。
-- 三地页面使用独立的本地 SVG 场景插画，不依赖外部图片 CDN。
+- 新年目标保存在当前浏览器 `localStorage`，不会自动上传。
+- 御神签与春联为本地生成的文化互动，不代表真实神社签文或传统名家作品。
+- 回忆照片等首页数据仍按首页现有本地存储逻辑处理。
 
-## 隐私
+## 技术
 
-页面中的浏览器本地保存功能只保存在访客自己的浏览器中，不会自动上传到本项目服务器。请不要在公共设备上保存敏感内容。
+原生 HTML、CSS、JavaScript、SVG、Canvas 与 Web Audio API。无构建步骤、无框架依赖、无服务端账号系统。
 
 ## License
 
-MIT License，详见 [`LICENSE`](LICENSE)。
-
----
-
-Made with curiosity and JavaScript. 新年快乐！
+MIT License. See [LICENSE](LICENSE).

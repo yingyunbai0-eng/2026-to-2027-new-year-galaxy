@@ -1,10 +1,15 @@
-手机 GitHub 上传说明
+2027 · 新年星河 — v1.3
 
-1. 解压本 ZIP。
-2. 打开解压后的 2027-new-year-galaxy 文件夹。
-3. 将里面的全部文件上传到 GitHub 仓库根目录。
-4. 这个版本故意采用扁平目录：不要再建立 css、js、assets 子文件夹。
-5. GitHub 仓库 Settings -> Pages -> Deploy from a branch -> main -> /(root) -> Save。
-6. 部署完成后打开 GitHub Pages 给出的网址。
+这是完整项目包，建议先解压，再用浏览器或本地 HTTP 服务器预览。
 
-提醒：不能只上传 HTML；style.css、regions.css、app.js、region.js、favicon.svg，以及 scene-japan.svg、scene-usa.svg、scene-china.svg 也必须一起上传。
+本地预览：
+1. 解压项目。
+2. 在此文件夹运行：python -m http.server 8000
+3. 浏览器打开：http://localhost:8000
+
+更新现有 GitHub 仓库：
+- 上传并覆盖 japan.html、usa.html、china.html、regions.css。
+- 上传并覆盖 scene-japan.svg、scene-usa.svg、scene-china.svg。
+- 可选：同时更新 README.md 与 CHANGELOG.md。
+- index.html、style.css、app.js、region.js 本版本无需替换。
+- 保持所有文件在仓库根目录（root），不要把资源移入子目录。
