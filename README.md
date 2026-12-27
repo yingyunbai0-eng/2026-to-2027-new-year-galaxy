@@ -1,5 +1,7 @@
 # 2027 · 新年星河 | New Year Galaxy
 
+> Current release: **v1.2 — Regional Experience Upgrade**
+
 一个面向手机与桌面浏览器的全球跨年互动网页。首页提供东京、华盛顿特区与北京的时钟和跨年倒计时，并可进入日本、美国和中国的新年文化主题页面。
 
 > 设计概念图：[`concept-preview.png`](concept-preview.png)。这是视觉参考图，不是实际运行截图。
@@ -9,6 +11,15 @@
 启用 GitHub Pages 后，网站地址通常为：
 
 `https://<你的GitHub用户名>.github.io/<仓库名>/`
+
+## v1.2 升级内容
+
+- 三个文化页面增加各自的原创 SVG 夜景背景与主题动效。
+- 日本：御神签结果增加签运等级、祝福与行动建议。
+- 美国：按主题生成可执行的新年目标，支持本地保存、完成标记和删除。
+- 中国：按祝愿主题生成原创春联，支持复制分享。
+- 首页北京入口改用 🧧 图标，避免浏览器把单字“福”翻译成英文后撑破图标容器。
+- 对按钮焦点、移动端布局、无障碍提示和减少动态效果偏好作了补充。
 
 ## 页面
 
@@ -31,9 +42,14 @@
 ├── regions.css
 ├── app.js
 ├── region.js
+├── scene-japan.svg
+├── scene-usa.svg
+├── scene-china.svg
 ├── favicon.svg
 ├── concept-preview.png
 ├── README.md
+├── CHANGELOG.md
+├── START-HERE.txt
 ├── LICENSE
 └── .nojekyll
 ```
@@ -65,6 +81,13 @@ python -m http.server 8000
 - 北京：`Asia/Shanghai`
 
 使用 IANA 时区标识计算当地时间，避免将华盛顿时间永久写死为 UTC−5。
+
+## 文化互动
+
+- 日本页面：御神签风格的随机祝福体验（仅供互动，不代表真实神社签文）。
+- 美国页面：按学习、健康、关系或创造主题生成新年目标，并可在本机保存、标记完成或删除。
+- 中国页面：按祝愿主题生成原创春联，并复制分享。
+- 三地页面使用独立的本地 SVG 场景插画，不依赖外部图片 CDN。
 
 ## 隐私
 

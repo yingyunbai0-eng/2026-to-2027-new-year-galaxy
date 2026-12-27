@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Washington DC at night with the Washington Monument, Capitol dome and fireworks">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#06142e"/><stop offset=".55" stop-color="#173354"/><stop offset="1" stop-color="#080f20"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#25496c"/><stop offset="1" stop-color="#071225"/></linearGradient>
+ <linearGradient id="stone" x2="1" y2="0"><stop stop-color="#536985"/><stop offset=".5" stop-color="#b3c1cf"/><stop offset="1" stop-color="#344b68"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<g fill="#fff2d4" opacity=".8"><circle cx="150" cy="120" r="2"/><circle cx="320" cy="250" r="2"/><circle cx="590" cy="110" r="2"/><circle cx="930" cy="155" r="2"/><circle cx="1200" cy="95" r="2"/><circle cx="1490" cy="260" r="2"/></g>
+<!-- fireworks -->
+<g fill="none" stroke-width="5" stroke-linecap="round" filter="url(#glow)"><g transform="translate(350 235)" stroke="#f5d28e"><circle r="20" stroke-opacity=".8"/><path d="M0 -130V-46M0 46V130M-130 0H-46M46 0H130M-92 -92L-33 -33M33 33L92 92M92 -92L33 -33M-33 33L-92 92"/></g><g transform="translate(1210 250)" stroke="#9bc6f2"><circle r="18"/><path d="M0 -110V-38M0 38V110M-110 0H-38M38 0H110M-78 -78L-27 -27M27 27L78 78M78 -78L27 -27M-27 27L-78 78"/></g></g>
+<!-- skyline -->
+<path d="M0 630H1600V740H0Z" fill="#0b1c32"/><g fill="#243a57" stroke="#7b8fa8" stroke-opacity=".25" stroke-width="3"><rect x="40" y="570" width="150" height="110"/><rect x="200" y="600" width="90" height="80"/><rect x="1310" y="580" width="110" height="100"/><rect x="1440" y="610" width="120" height="70"/></g><g fill="#f2d49d" opacity=".65"><path d="M60 590h12v20H60zM94 590h12v20H94zM130 590h12v20h-12zM222 620h12v14h-12zM250 620h12v14h-12zM1340 600h12v18h-12zM1380 600h12v18h-12zM1470 625h12v14h-12z"/></g>
+<!-- Washington Monument obelisk -->
+<g transform="translate(760 250)" filter="url(#glow)"><path d="M0 0L-18 390H18Z" fill="url(#stone)"/><path d="M-18 390H18V410H-18Z" fill="#8095aa"/><path d="M0 0L-5 20H5Z" fill="#dce5ed"/></g>
+<!-- Capitol dome and wings -->
+<g transform="translate(1160 490)" fill="url(#stone)" stroke="#b9c6d2" stroke-opacity=".5" stroke-width="3"><path d="M-240 145H240V215H-240Z"/><path d="M-205 65H205V145H-205Z"/><path d="M-140 70V145M-95 70V145M-50 70V145M0 70V145M50 70V145M95 70V145M140 70V145" stroke="#d5dce3" stroke-width="16"/><path d="M-90 70 Q-90 -35 0 -60 Q90 -35 90 70Z"/><path d="M-54 0Q-54 -88 0 -104Q54 -88 54 0Z"/><path d="M0 -105V-145" stroke-width="9"/></g>
+<!-- Potomac -->
+<rect y="740" width="1600" height="160" fill="url(#water)"/><g stroke="#b6d5e9" stroke-opacity=".35" stroke-width="3"><path d="M0 770H1600M120 808H650M870 795H1510M300 850H1240"/></g>
+<path d="M0 728Q280 708 520 730T1010 725T1600 730" fill="none" stroke="#f3d49b" stroke-opacity=".55" stroke-width="4" filter="url(#glow)"/>
+</svg>

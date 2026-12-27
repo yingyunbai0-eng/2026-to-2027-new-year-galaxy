@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Japanese New Year night scene with Mount Fuji, torii gate, shrine lanterns and plum blossoms">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#07132d"/><stop offset=".55" stop-color="#182b4b"/><stop offset="1" stop-color="#090f20"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#29486a" stop-opacity=".7"/><stop offset="1" stop-color="#071225"/></linearGradient>
+ <linearGradient id="mountain" x2="0" y2="1"><stop stop-color="#71839e"/><stop offset="1" stop-color="#233650"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#e46e55"/><stop offset="1" stop-color="#842c35"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1280" cy="150" r="76" fill="#f8e8c7" opacity=".82" filter="url(#glow)"/><circle cx="1280" cy="150" r="68" fill="#fff3d8"/>
+<g fill="#fff2d4" opacity=".8"><circle cx="140" cy="110" r="2"/><circle cx="330" cy="210" r="2"/><circle cx="540" cy="88" r="2"/><circle cx="760" cy="190" r="1.8"/><circle cx="980" cy="90" r="2"/><circle cx="1110" cy="250" r="1.5"/><circle cx="1480" cy="300" r="2"/><circle cx="220" cy="330" r="1.5"/></g>
+<!-- Mount Fuji -->
+<path d="M520 640 L930 270 L1335 640Z" fill="url(#mountain)" opacity=".88"/><path d="M812 375 L930 270 L1052 380 L1000 360 L967 389 L930 356 L895 390 L860 365Z" fill="#e7edf0" opacity=".88"/>
+<path d="M520 640 L930 270 L1335 640" fill="none" stroke="#a9b9c8" stroke-opacity=".35" stroke-width="5"/>
+<!-- distant town -->
+<path d="M0 620H1600V720H0Z" fill="#0a182c"/><g fill="#d9a66c" opacity=".7"><rect x="70" y="590" width="24" height="80"/><rect x="115" y="560" width="32" height="110"/><rect x="190" y="610" width="55" height="60"/><rect x="1360" y="600" width="42" height="70"/><rect x="1430" y="570" width="24" height="100"/><rect x="1490" y="615" width="58" height="55"/></g>
+<!-- lake -->
+<rect y="700" width="1600" height="200" fill="url(#water)"/><g stroke="#dba66b" stroke-opacity=".4" stroke-width="3"><path d="M0 738H1600M100 782H500M780 765H1390M250 820H950M1120 850H1540"/></g>
+<!-- torii gate -->
+<g transform="translate(1110 375)" filter="url(#glow)"><path d="M-150 0 Q0 -24 150 0 L165 25 Q0 8 -165 25Z" fill="#d65343"/><path d="M-135 34H-105V340H-135Z M105 34H135V340H105Z" fill="url(#red)"/><path d="M-160 70H160V92H-160Z" fill="#b63e3c"/><path d="M-178 -5H178V17H-178Z" fill="#e47758"/><path d="M-150 340H-90M90 340H150" stroke="#d98d69" stroke-width="12"/></g>
+<!-- shrine roof silhouette -->
+<path d="M70 680 Q210 590 350 680 L325 700H95Z" fill="#111b2c" stroke="#bd805b" stroke-opacity=".5" stroke-width="5"/><path d="M110 680V760M310 680V760" stroke="#512d35" stroke-width="18"/>
+<!-- lantern -->
+<g transform="translate(1450 440)" filter="url(#glow)"><path d="M0 -45V-20" stroke="#d7b17b" stroke-width="5"/><rect x="-30" y="-20" width="60" height="90" rx="22" fill="#dc8051"/><path d="M-26 0H26M-26 52H26" stroke="#f6c486" stroke-width="4"/><path d="M0 70V112" stroke="#e4b16e" stroke-width="4"/></g>
+<!-- plum branch -->
+<g fill="none" stroke="#4a3542" stroke-width="12" stroke-linecap="round"><path d="M0 120 Q140 160 210 255 T410 310"/><path d="M145 164L180 75M245 230L300 145M330 282L400 220"/></g>
+<g fill="#f0b7c2" stroke="#ffd8d8" stroke-width="2"><g transform="translate(180 78)"><circle r="13" cy="-16"/><circle r="13" cx="15" cy="-4"/><circle r="13" cx="8" cy="14"/><circle r="13" cx="-10" cy="14"/><circle r="13" cx="-16" cy="-4"/><circle r="5" fill="#f5d28f"/></g><g transform="translate(300 145) scale(.8)"><circle r="13" cy="-16"/><circle r="13" cx="15" cy="-4"/><circle r="13" cx="8" cy="14"/><circle r="13" cx="-10" cy="14"/><circle r="13" cx="-16" cy="-4"/><circle r="5" fill="#f5d28f"/></g><g transform="translate(400 220) scale(.7)"><circle r="13" cy="-16"/><circle r="13" cx="15" cy="-4"/><circle r="13" cx="8" cy="14"/><circle r="13" cx="-10" cy="14"/><circle r="13" cx="-16" cy="-4"/><circle r="5" fill="#f5d28f"/></g></g>
+<rect width="1600" height="900" fill="#061126" opacity=".18"/>
+</svg>

@@ -15,7 +15,7 @@
   </header>
   <main>
     <section class="region-hero">
-      <div class="region-scenery" aria-hidden="true"></div>
+      <div class="region-scenery scene-japan" aria-hidden="true"></div>
       <p class="region-kicker">🇯🇵　A NEW YEAR, A LOCAL TRADITION</p>
       <h1 class="region-title">初春を迎える</h1>
       <p class="region-subtitle">日本 · 东京 / JAPAN · TOKYO</p>
@@ -38,18 +38,27 @@
         <p>抽一支虚拟御神签，为新的一年收下一句祝福。</p>
       </div>
       <div class="culture-grid">
-        <article class="culture-card" data-mark="鐘"><span class="culture-icon" aria-hidden="true">🔔</span><h3>除夜之钟 · Joya no Kane</h3><p>许多佛教寺院会在除夕夜敲响钟声 108 次。这个仪式与佛教中烦恼的象征数字有关，寓意在新年到来之际放下旧一年的烦忧。</p><span class="culture-tag">12 月 31 日 · 寺院传统</span></article>
-        <article class="culture-card" data-mark="初"><span class="culture-icon" aria-hidden="true">⛩</span><h3>初诣 · Hatsumōde</h3><p>新年第一次前往神社或寺院参拜，祈愿新的一年平安顺遂。人们也可能抽取御神签（おみくじ），或请购护身符。</p><span class="culture-tag">1 月 1 日起 · 新年参拜</span></article>
-        <article class="culture-card" data-mark="食"><span class="culture-icon" aria-hidden="true">🍱</span><h3>御节料理 · Osechi Ryōri</h3><p>御节料理通常装在层叠漆盒中，不同食材寄托着健康、丰收、长寿等祝愿。年越荞麦面（年越しそば）也是不少家庭在除夕享用的食物。</p><span class="culture-tag">家庭饮食文化</span></article>
-        <article class="culture-card" data-mark="飾"><span class="culture-icon" aria-hidden="true">🎍</span><h3>门松与镜饼 · Kadomatsu / Kagami Mochi</h3><p>门松常以松枝和竹装饰，摆在入口迎接新年；镜饼则由大小两层年糕叠放而成，是常见的新年供奉装饰。</p><span class="culture-tag">年末装饰</span></article>
+        <article class="culture-card" data-mark="鐘"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🔔</span><h3>除夜之钟 · Joya no Kane</h3><p>许多佛教寺院会在除夕夜敲响钟声 108 次。这个仪式与佛教中烦恼的象征数字有关，寓意在新年到来之际放下旧一年的烦忧。</p><span class="culture-tag">12 月 31 日 · 寺院传统</span></article>
+        <article class="culture-card" data-mark="初"><span class="culture-icon notranslate" translate="no" aria-hidden="true">⛩</span><h3>初诣 · Hatsumōde</h3><p>新年第一次前往神社或寺院参拜，祈愿新的一年平安顺遂。人们也可能抽取御神签（おみくじ），或请购护身符。</p><span class="culture-tag">1 月 1 日起 · 新年参拜</span></article>
+        <article class="culture-card" data-mark="食"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🍱</span><h3>御节料理 · Osechi Ryōri</h3><p>御节料理通常装在层叠漆盒中，不同食材寄托着健康、丰收、长寿等祝愿。年越荞麦面（年越しそば）也是不少家庭在除夕享用的食物。</p><span class="culture-tag">家庭饮食文化</span></article>
+        <article class="culture-card" data-mark="飾"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🎍</span><h3>门松与镜饼 · Kadomatsu / Kagami Mochi</h3><p>门松常以松枝和竹装饰，摆在入口迎接新年；镜饼则由大小两层年糕叠放而成，是常见的新年供奉装饰。</p><span class="culture-tag">年末装饰</span></article>
       </div>
       <div class="culture-note"><strong>小小的文化提醒：</strong>日本各地与家庭的习惯并不完全相同。初诣也不只发生在 1 月 1 日当天，许多人会在新年头几天择日前往。</div>
     </section>
-    <section class="experience-panel region-wrap">
-      <h3>来一次小小的文化体验</h3>
-      <p>抽一支虚拟御神签，为新的一年收下一句祝福。</p>
-      <button class="region-button" id="culture-action" type="button">抽取我的御神签 ✧</button>
-      <div class="experience-result" id="experience-result" aria-live="polite">让这个新年，多一点属于你的仪式感。</div>
+    <section class="experience-panel omikuji-panel region-wrap" aria-labelledby="experience-title">
+      <div class="experience-eyebrow">A SMALL NEW YEAR RITUAL</div>
+      <h3 id="experience-title">抽一支属于你的御神签</h3>
+      <p>在日本的新年参拜中，有些人会抽取御神签。现在，轻轻摇一摇签筒，为新的一年收下一句祝福。</p>
+      <div class="omikuji-stage">
+        <div class="omikuji-seal notranslate" translate="no" aria-hidden="true">おみくじ</div>
+        <div class="omikuji-slip" id="experience-result" aria-live="polite">
+          <span class="fortune-grade" id="fortune-grade">签筒待启</span>
+          <strong id="fortune-message">愿你所行皆有光</strong>
+          <small id="fortune-advice">点击下方按钮，抽取今年的第一句祝福。</small>
+        </div>
+      </div>
+      <button class="region-button" id="culture-action" type="button">摇签 · 抽取御神签 ✧</button>
+      <p class="experience-footnote">仅供节庆互动与文化体验，不代表真实神社的御神签。</p>
     </section>
     <section class="source-links region-wrap">
       <strong>延伸阅读 / SOURCES：</strong> <a href="https://www.japan.travel/en/uk/inspiration/japanese-new-year/" target="_blank" rel="noopener noreferrer">日本国家旅游局：日本的新年庆祝方式</a>　·　<a href="https://www.japan.travel/en/sg/story/enjoy-new-year-japan-tips-toshikoshi-and-shogatsu/" target="_blank" rel="noopener noreferrer">日本国家旅游局：年越荞麦面、御节与初诣</a>　·　<a href="https://faq.japan-travel.jnto.go.jp/en/japan-magazine/1812_newyear/" target="_blank" rel="noopener noreferrer">日本国家旅游局：初诣与新年参拜</a>

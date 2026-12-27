@@ -15,7 +15,7 @@
   </header>
   <main>
     <section class="region-hero">
-      <div class="region-scenery" aria-hidden="true"></div>
+      <div class="region-scenery scene-china" aria-hidden="true"></div>
       <p class="region-kicker">🇨🇳　A NEW YEAR, A LOCAL TRADITION</p>
       <h1 class="region-title">山河迎新 · 万象更新</h1>
       <p class="region-subtitle">中国 · 北京 / CHINA · BEIJING</p>
@@ -38,18 +38,33 @@
         <p>抽取一副原创春节主题春联，感受汉字对仗与辞旧迎新的祝愿。</p>
       </div>
       <div class="culture-grid">
-        <article class="culture-card" data-mark="元"><span class="culture-icon" aria-hidden="true">🗓</span><h3>元旦 · 公历新年</h3><p>现代中国将公历 1 月 1 日称为元旦。城市里的跨年活动、倒数、文艺演出和亲友祝福，构成了许多人迎接公历新年的方式。</p><span class="culture-tag">公历 1 月 1 日</span></article>
-        <article class="culture-card" data-mark="春"><span class="culture-icon" aria-hidden="true">🧧</span><h3>春节 · 农历新年</h3><p>春节在农历正月初一，是中国传统新年文化的重要核心。除夕团圆、守岁、拜年等习俗围绕着家庭团聚、辞旧迎新与祈福展开。</p><span class="culture-tag">农历正月初一 · 非公历元旦</span></article>
-        <article class="culture-card" data-mark="联"><span class="culture-icon" aria-hidden="true">🏮</span><h3>春联、福字与年节装饰</h3><p>红色春联、门神画和福字常用于春节装饰，表达迎春纳福、平安顺遂的愿望。不同地区的装饰形式和张贴习惯各有特色。</p><span class="culture-tag">春节装饰文化</span></article>
-        <article class="culture-card" data-mark="舞"><span class="culture-icon" aria-hidden="true">🐉</span><h3>舞龙舞狮与节庆表演</h3><p>舞龙、舞狮等民俗表演常见于春节期间的社区庆典，也会出现在其他地方性节庆活动中，体现了热闹、团结与祈福的节日气氛。</p><span class="culture-tag">民俗表演 · 地域多样</span></article>
+        <article class="culture-card" data-mark="元"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🗓</span><h3>元旦 · 公历新年</h3><p>现代中国将公历 1 月 1 日称为元旦。城市里的跨年活动、倒数、文艺演出和亲友祝福，构成了许多人迎接公历新年的方式。</p><span class="culture-tag">公历 1 月 1 日</span></article>
+        <article class="culture-card" data-mark="春"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🧧</span><h3>春节 · 农历新年</h3><p>春节在农历正月初一，是中国传统新年文化的重要核心。除夕团圆、守岁、拜年等习俗围绕着家庭团聚、辞旧迎新与祈福展开。</p><span class="culture-tag">农历正月初一 · 非公历元旦</span></article>
+        <article class="culture-card" data-mark="联"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🏮</span><h3>春联、福字与年节装饰</h3><p>红色春联、门神画和福字常用于春节装饰，表达迎春纳福、平安顺遂的愿望。不同地区的装饰形式和张贴习惯各有特色。</p><span class="culture-tag">春节装饰文化</span></article>
+        <article class="culture-card" data-mark="舞"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🐉</span><h3>舞龙舞狮与节庆表演</h3><p>舞龙、舞狮等民俗表演常见于春节期间的社区庆典，也会出现在其他地方性节庆活动中，体现了热闹、团结与祈福的节日气氛。</p><span class="culture-tag">民俗表演 · 地域多样</span></article>
       </div>
       <div class="culture-note"><strong>重要区别：</strong>公历 1 月 1 日是元旦；春联、年夜饭、守岁、拜年、压岁钱等通常与农历春节联系更紧密。把春节习俗放在这里，是为了介绍中国传统新年文化，并不表示这些习俗都发生在公历元旦。</div>
     </section>
-    <section class="experience-panel region-wrap">
-      <h3>来一次小小的文化体验</h3>
-      <p>抽取一副原创春节主题春联，感受汉字对仗与辞旧迎新的祝愿。</p>
-      <button class="region-button" id="culture-action" type="button">生成一副新春对联 ✧</button>
-      <div class="experience-result" id="experience-result" aria-live="polite">让这个新年，多一点属于你的仪式感。</div>
+    <section class="experience-panel couplet-panel region-wrap" aria-labelledby="experience-title">
+      <div class="experience-eyebrow">A WISH IN TWO LINES</div>
+      <h3 id="experience-title">把祝福写进一副春联</h3>
+      <p>选择一个祝愿主题，生成一副原创春联。你可以复制文字，分享给家人和朋友。</p>
+      <label class="experience-label" for="couplet-theme">今年想寄托什么心愿？</label>
+      <select class="experience-select" id="couplet-theme">
+        <option value="peace">平安顺遂</option>
+        <option value="study">学业进步</option>
+        <option value="career">事业新程</option>
+        <option value="family">阖家团圆</option>
+        <option value="journey">远行有光</option>
+      </select>
+      <button class="region-button" id="culture-action" type="button">生成我的新春对联 ✧</button>
+      <div class="couplet-result" id="experience-result" aria-live="polite">
+        <div class="couplet-line"><span>上联</span><strong id="couplet-upper">春风入户添新岁</strong></div>
+        <div class="couplet-line"><span>下联</span><strong id="couplet-lower">瑞气盈门纳百祥</strong></div>
+        <div class="couplet-banner"><span>横批</span><strong id="couplet-banner">万象更新</strong></div>
+      </div>
+      <button class="region-button secondary" id="copy-couplet" type="button" disabled>复制这副春联</button>
+      <p class="experience-footnote">由网页组合生成的原创祝福文字，并非传统名家作品。</p>
     </section>
     <section class="source-links region-wrap">
       <strong>延伸阅读 / SOURCES：</strong> <a href="https://www.beijing.gov.cn/renwen/zt/wmdjr/cj/202303/t20230314_2936365.html" target="_blank" rel="noopener noreferrer">北京市人民政府：春节的历史与传统</a>　·　<a href="https://ich.unesco.org/en/RL/spring-festival-social-practices-of-the-chinese-people-in-celebration-of-the-traditional-new-year-02126" target="_blank" rel="noopener noreferrer">联合国教科文组织：春节社会实践（非遗）</a>　·　<a href="https://xzfg.moj.gov.cn/law/download?LawID=1737&t=1794295677961&type=pdf" target="_blank" rel="noopener noreferrer">中华人民共和国司法部：全国年节及纪念日放假办法</a>

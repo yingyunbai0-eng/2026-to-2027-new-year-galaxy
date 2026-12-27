@@ -15,7 +15,7 @@
   </header>
   <main>
     <section class="region-hero">
-      <div class="region-scenery" aria-hidden="true"></div>
+      <div class="region-scenery scene-usa" aria-hidden="true"></div>
       <p class="region-kicker">🇺🇸　A NEW YEAR, A LOCAL TRADITION</p>
       <h1 class="region-title">A New Year Begins</h1>
       <p class="region-subtitle">美国 · 华盛顿特区 / UNITED STATES</p>
@@ -38,18 +38,36 @@
         <p>随机生成一个温柔又实际的新年目标，把它变成可以从今天开始的小行动。</p>
       </div>
       <div class="culture-grid">
-        <article class="culture-card" data-mark="12"><span class="culture-icon" aria-hidden="true">🎉</span><h3>午夜倒数 · Countdown</h3><p>许多城市会举办跨年倒数、音乐演出或公共庆典。纽约时代广场的水晶球降落是美国最具代表性的电视跨年场景之一——但它发生在纽约市，并非华盛顿特区。</p><span class="culture-tag">城市庆典 · 因地而异</span></article>
-        <article class="culture-card" data-mark="♫"><span class="culture-icon" aria-hidden="true">🎶</span><h3>《友谊地久天长》· Auld Lang Syne</h3><p>在一些美国跨年聚会中，人们会在午夜前后唱起这首源自苏格兰的歌曲，用熟悉的旋律回顾旧日情谊。</p><span class="culture-tag">午夜音乐传统</span></article>
-        <article class="culture-card" data-mark="✍"><span class="culture-icon" aria-hidden="true">📝</span><h3>新年计划 · New Year’s Resolutions</h3><p>有人会在新年写下个人目标，例如学习新技能、保持运动、阅读或改善生活习惯。它不是必须完成的仪式，更像给自己一个重新出发的机会。</p><span class="culture-tag">个人仪式</span></article>
-        <article class="culture-card" data-mark="🎆"><span class="culture-icon" aria-hidden="true">🎇</span><h3>烟花、祝酒与庆祝</h3><p>烟花、派对、与亲友举杯祝愿，是不少地方常见的跨年活动。美国地域和文化多元，庆祝方式也会随社区而变化。</p><span class="culture-tag">公共与家庭庆祝</span></article>
+        <article class="culture-card" data-mark="12"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🎉</span><h3>午夜倒数 · Countdown</h3><p>许多城市会举办跨年倒数、音乐演出或公共庆典。纽约时代广场的水晶球降落是美国最具代表性的电视跨年场景之一——但它发生在纽约市，并非华盛顿特区。</p><span class="culture-tag">城市庆典 · 因地而异</span></article>
+        <article class="culture-card" data-mark="♫"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🎶</span><h3>《友谊地久天长》· Auld Lang Syne</h3><p>在一些美国跨年聚会中，人们会在午夜前后唱起这首源自苏格兰的歌曲，用熟悉的旋律回顾旧日情谊。</p><span class="culture-tag">午夜音乐传统</span></article>
+        <article class="culture-card" data-mark="✍"><span class="culture-icon notranslate" translate="no" aria-hidden="true">📝</span><h3>新年计划 · New Year’s Resolutions</h3><p>有人会在新年写下个人目标，例如学习新技能、保持运动、阅读或改善生活习惯。它不是必须完成的仪式，更像给自己一个重新出发的机会。</p><span class="culture-tag">个人仪式</span></article>
+        <article class="culture-card" data-mark="🎆"><span class="culture-icon notranslate" translate="no" aria-hidden="true">🎇</span><h3>烟花、祝酒与庆祝</h3><p>烟花、派对、与亲友举杯祝愿，是不少地方常见的跨年活动。美国地域和文化多元，庆祝方式也会随社区而变化。</p><span class="culture-tag">公共与家庭庆祝</span></article>
       </div>
       <div class="culture-note"><strong>地点说明：</strong>本页以华盛顿特区作为时区与城市视觉入口。时代广场水晶球降落属于纽约市的活动；美国各地的庆祝活动并不相同。</div>
     </section>
-    <section class="experience-panel region-wrap">
-      <h3>来一次小小的文化体验</h3>
-      <p>随机生成一个温柔又实际的新年目标，把它变成可以从今天开始的小行动。</p>
-      <button class="region-button" id="culture-action" type="button">给我一个新年目标 ↗</button>
-      <div class="experience-result" id="experience-result" aria-live="polite">让这个新年，多一点属于你的仪式感。</div>
+    <section class="experience-panel resolution-panel region-wrap" aria-labelledby="experience-title">
+      <div class="experience-eyebrow">MAKE A FRESH START</div>
+      <h3 id="experience-title">把一个新年愿望，变成今天的行动</h3>
+      <p>从一个你真正关心的方向开始。生成的目标可以保存到这台设备，之后回来继续查看。</p>
+      <label class="experience-label" for="resolution-category">我想从哪个方向开始？</label>
+      <select class="experience-select" id="resolution-category">
+        <option value="learning">学习与成长</option>
+        <option value="health">健康与生活</option>
+        <option value="connection">关系与陪伴</option>
+        <option value="creativity">创造与探索</option>
+      </select>
+      <button class="region-button" id="culture-action" type="button">生成我的新年目标 ↗</button>
+      <div class="resolution-result" id="experience-result" aria-live="polite">
+        <span class="resolution-kicker">YOUR NEXT SMALL STEP</span>
+        <strong id="resolution-title">从一个小小的开始</strong>
+        <p id="resolution-step">选择一个方向，生成一项可执行的目标。</p>
+      </div>
+      <button class="region-button secondary" id="save-resolution" type="button" disabled>保存到我的目标清单</button>
+      <div class="saved-resolution-wrap">
+        <div class="saved-resolution-heading"><span>我的目标清单</span><small id="resolution-count">0 项已保存</small></div>
+        <ul class="saved-resolution-list" id="resolution-list"><li class="saved-empty">你的第一项目标，还在等你写下。</li></ul>
+      </div>
+      <p class="experience-footnote">目标仅保存在当前浏览器的本地存储中，不会上传到网站。</p>
     </section>
     <section class="source-links region-wrap">
       <strong>延伸阅读 / SOURCES：</strong> <a href="https://static.america.gov/uploads/sites/8/2016/03/US-Holidays-Series_New-Years-Day_English_508.pdf" target="_blank" rel="noopener noreferrer">美国国务院 America.gov：New Year’s Day 传统介绍（PDF）</a>　·　<a href="https://www.timessquarenyc.org/nye/nye-history-times-square-ball" target="_blank" rel="noopener noreferrer">Times Square NYC：水晶球降落历史</a>
