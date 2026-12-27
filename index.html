@@ -42,7 +42,15 @@
         <h1><span class="year-text">2027</span><span class="title-orbit" aria-hidden="true"></span></h1>
         <div class="hero-subtitle"><span></span>新年星河<span></span></div>
         <p class="hero-description">把过去交给星光，把未来写进宇宙。<br>愿每一个认真生活的你，都能抵达心中的远方。</p>
-        <div class="global-clock-grid" aria-label="东京、华盛顿和北京当地时间与跨年倒计时">
+        <div class="global-clock-grid" aria-label="按英文城市名称排序：北京、东京和华盛顿当地时间与跨年倒计时">
+          <article class="global-clock-card" data-city="beijing">
+            <div class="clock-card-top"><span class="city-flag">🇨🇳</span><span class="city-name">北京 <small>Beijing</small></span><span class="zone-name">CST · UTC+8</span></div>
+            <time class="city-clock" id="clock-beijing">--:--:--</time>
+            <div class="city-date" id="date-beijing">正在同步当地时间</div>
+            <div class="city-countdown-label">迎接 2027 还有</div>
+            <div class="city-countdown" id="city-countdown-beijing">--天 --:--:--</div>
+            <div class="city-status" id="status-beijing">等待新年</div>
+          </article>
           <article class="global-clock-card" data-city="tokyo">
             <div class="clock-card-top"><span class="city-flag">🇯🇵</span><span class="city-name">东京 <small>Tokyo</small></span><span class="zone-name">JST · UTC+9</span></div>
             <time class="city-clock" id="clock-tokyo">--:--:--</time>
@@ -58,14 +66,6 @@
             <div class="city-countdown-label">迎接 2027 还有</div>
             <div class="city-countdown" id="city-countdown-washington">--天 --:--:--</div>
             <div class="city-status" id="status-washington">等待新年</div>
-          </article>
-          <article class="global-clock-card" data-city="beijing">
-            <div class="clock-card-top"><span class="city-flag">🇨🇳</span><span class="city-name">北京 <small>Beijing</small></span><span class="zone-name">CST · UTC+8</span></div>
-            <time class="city-clock" id="clock-beijing">--:--:--</time>
-            <div class="city-date" id="date-beijing">正在同步当地时间</div>
-            <div class="city-countdown-label">迎接 2027 还有</div>
-            <div class="city-countdown" id="city-countdown-beijing">--天 --:--:--</div>
-            <div class="city-status" id="status-beijing">等待新年</div>
           </article>
         </div>
       </div>
@@ -91,6 +91,10 @@
           <span class="eyebrow-line"></span>
         </div>
         <div class="region-entry-grid">
+          <a class="region-entry-card china-entry" href="china.html">
+            <span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🧧</span>
+            <span class="region-entry-copy"><strong>中国 · 北京</strong><small>元旦与春节文化的双重时间线</small><em>EXPLORE CHINA ↗</em></span>
+          </a>
           <a class="region-entry-card japan-entry" href="japan.html">
             <span class="region-entry-icon" aria-hidden="true">⛩</span>
             <span class="region-entry-copy"><strong>日本 · 东京</strong><small>初诣、除夜之钟与新年料理</small><em>EXPLORE JAPAN ↗</em></span>
@@ -98,10 +102,6 @@
           <a class="region-entry-card usa-entry" href="usa.html">
             <span class="region-entry-icon" aria-hidden="true">✦</span>
             <span class="region-entry-copy"><strong>美国 · 华盛顿</strong><small>倒数、烟花与新年愿望</small><em>EXPLORE THE U.S. ↗</em></span>
-          </a>
-          <a class="region-entry-card china-entry" href="china.html">
-            <span class="region-entry-icon notranslate" translate="no" aria-hidden="true">🧧</span>
-            <span class="region-entry-copy"><strong>中国 · 北京</strong><small>元旦与春节文化的双重时间线</small><em>EXPLORE CHINA ↗</em></span>
           </a>
         </div>
       </section>
