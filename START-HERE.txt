@@ -1,0 +1,10 @@
+手机 GitHub 上传说明
+
+1. 解压本 ZIP。
+2. 打开解压后的 2027-new-year-galaxy 文件夹。
+3. 将里面的全部文件上传到 GitHub 仓库根目录。
+4. 这个版本故意采用扁平目录：不要再建立 css、js、assets 子文件夹。
+5. GitHub 仓库 Settings -> Pages -> Deploy from a branch -> main -> /(root) -> Save。
+6. 部署完成后打开 GitHub Pages 给出的网址。
+
+提醒：不能只上传 HTML；style.css、regions.css、app.js、region.js、favicon.svg 也必须一起上传。
