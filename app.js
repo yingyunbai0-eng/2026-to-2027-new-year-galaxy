@@ -67,7 +67,8 @@
     firedCities.add(city.id);
     const card = $(`[data-city="${city.id}"]`);
     card?.classList.add('is-celebrated');
-    $('#status-' + city.id).textContent = '🎉 已进入 2027';
+    $('#status-' + city.id).textContent = '🎆 已跨年 · Happy New Year';
+    window.dispatchEvent(new CustomEvent('nyg:crossed', { detail: { id: city.id, name: city.name } }));
     for (let i = 0; i < 7; i += 1) {
       const x = window.innerWidth * (0.2 + Math.random() * 0.6);
       const y = window.innerHeight * (0.15 + Math.random() * 0.42);
@@ -88,11 +89,17 @@
       clockEl.textContent = localTime;
       clockEl.dateTime = now.toISOString();
       $('#' + city.date).textContent = localDate;
-      $('#' + city.countdown).textContent = diff > 0 ? formatRemaining(diff).text : '2027 · 新年快乐';
+      $('#' + city.countdown).textContent = diff > 0 ? formatRemaining(diff).text : '已跨年 🎆';
       const previousDiff = previousCountdowns.get(city.id);
+      const card = $(`[data-city="${city.id}"]`);
+      const label = card?.querySelector('.city-countdown-label');
       if (diff <= 0) {
-        $('#' + city.status).textContent = '✨ 已进入 2027';
+        $('#' + city.status).textContent = '🎆 已跨年 · Happy New Year';
+        if (label) label.textContent = '已进入 2027';
+        card?.classList.add('is-celebrated');
         if (previousDiff !== undefined && previousDiff > 0) launchCelebration(city);
+      } else if (label) {
+        label.textContent = '迎接 2027 还有';
       }
       previousCountdowns.set(city.id, diff);
     });
@@ -103,7 +110,7 @@
     if (!next) {
       ['days', 'hours', 'minutes', 'seconds'].forEach(id => $('#' + id).textContent = '00');
       $('.countdown-caption').innerHTML = '<span class="tiny-star">✦</span> 八座城市，已经全部进入 2027 <span class="tiny-star">✦</span>';
-      note.textContent = '全球跨年庆典 · 2027 已经启程';
+      note.textContent = '🎆 全球八城已全部进入 2027 · Happy New Year!';
       return;
     }
     const time = formatRemaining(next.target - now.getTime());
@@ -116,8 +123,9 @@
     main.setAttribute('aria-label', `距离${next.name}时间 2027 年 1 月 1 日零点还有 ${time.text}`);
   }
 
-  updateClocks(new Date());
-  setInterval(() => updateClocks(new Date()), 1000);
+  const nowDate = () => new Date(Date.now() + (window.__NYG_OFFSET__ || 0));
+  updateClocks(nowDate());
+  setInterval(() => updateClocks(nowDate()), 1000);
 
   // Canvas particle system: used by the hero sky and the fireworks laboratory.
   const canvas = $('#sky-canvas');

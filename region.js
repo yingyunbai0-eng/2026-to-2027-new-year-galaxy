@@ -55,16 +55,26 @@
     timeZone: config.zone, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
   });
 
+  let previousRemaining;
   function tick() {
-    const now = new Date();
+    const now = new Date(Date.now() + (window.__NYG_OFFSET__ || 0));
     if (clock) clock.textContent = timeFormatter.format(now);
     if (date) date.textContent = `${dateFormatter.format(now)} · ${config.label}`;
     const remaining = target - now.getTime();
     if (!countdown) return;
     if (remaining <= 0) {
-      countdown.textContent = '2027 · 新年快乐！';
+      countdown.textContent = '已跨年 🎆 Happy New Year!';
+      const label = document.querySelector('.time-countdown-label');
+      if (label) label.textContent = `${config.name}已进入 2027`;
+      document.body.classList.add('is-crossed');
+      if (previousRemaining !== undefined && previousRemaining > 0) {
+        window.dispatchEvent(new CustomEvent('nyg:crossed', { detail: { id: key, name: config.name } }));
+        showToast(`${config.name}已经迎来 2027！`);
+      }
+      previousRemaining = remaining;
       return;
     }
+    previousRemaining = remaining;
     const total = Math.floor(remaining / 1000);
     const days = Math.floor(total / 86400);
     const hours = Math.floor((total % 86400) / 3600);

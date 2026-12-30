@@ -1,0 +1,106 @@
+/* 2027 New Year Galaxy v1.5.0 — galaxy-plus styles (mobile-first) */
+
+/* decorative layers (cityscape/glow) extend past the viewport; clip without
+   creating a scroll container so the sticky header keeps working */
+html{overflow-x:clip}
+
+.city-greeting{
+  margin-top:8px;padding-top:8px;
+  border-top:1px dashed rgba(205,219,255,.22);
+  display:flex;flex-direction:column;gap:2px;text-align:left;
+}
+.city-greeting strong{font-size:13px;color:#ffd98a;font-weight:600;letter-spacing:.02em}
+.city-greeting span{font-size:11px;line-height:1.5;color:#aebfdd}
+.region-greeting{margin-top:12px}
+.region-greeting strong{font-size:15px}
+.region-greeting span{font-size:12px}
+
+/* crossed card glow pulse */
+@keyframes nyg-celebrated-pulse{
+  0%,100%{box-shadow:0 0 18px rgba(255,190,98,.22)}
+  50%{box-shadow:0 0 38px rgba(255,190,98,.5)}
+}
+.global-clock-card.is-celebrated{animation:nyg-celebrated-pulse 2.2s ease-in-out infinite}
+body.is-crossed .region-time-card{
+  border-color:rgba(255,216,147,.85);
+  box-shadow:0 0 34px rgba(255,190,98,.32);
+  animation:nyg-celebrated-pulse 2.2s ease-in-out infinite;
+}
+
+/* relay timeline */
+.nyg-relay{
+  width:min(850px,100%);margin:18px auto 6px;padding:16px 18px 14px;
+  border:1px solid rgba(205,219,255,.3);border-radius:20px;
+  background:linear-gradient(145deg,rgba(22,39,75,.8),rgba(8,19,43,.72));
+  box-shadow:0 12px 38px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.08);
+  backdrop-filter:blur(12px);text-align:center;box-sizing:border-box;
+}
+.nyg-relay-head h2{margin:0;font-size:19px;color:#fff;letter-spacing:.04em}
+.nyg-relay-head p{margin:5px 0 12px;font-size:12px;color:#aebfdd}
+.nyg-relay-track{
+  height:6px;border-radius:99px;background:rgba(205,219,255,.16);
+  overflow:hidden;margin:0 4px 14px;
+}
+.nyg-relay-fill{
+  height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,#9ed9ff,#ffd98a,#f5b7d0);
+  transition:width .8s ease;
+}
+.nyg-relay-nodes{
+  list-style:none;margin:0;padding:0;display:grid;
+  grid-template-columns:repeat(8,1fr);gap:8px;
+}
+.nyg-node{
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  padding:10px 2px 8px;border-radius:14px;min-width:0;
+  border:1px solid rgba(205,219,255,.14);background:rgba(10,22,48,.45);
+}
+.nyg-node-dot{
+  width:11px;height:11px;border-radius:50%;margin-bottom:3px;
+  background:#44557a;border:2px solid rgba(205,219,255,.4);box-sizing:border-box;
+}
+.nyg-node-flag{font-size:17px;line-height:1}
+.nyg-node strong{font-size:13px;color:#e8efff;white-space:nowrap}
+.nyg-node small{font-size:10px;color:#8fa3c8;white-space:nowrap}
+.nyg-node-state{font-style:normal;font-size:10px;color:#8fa3c8;white-space:nowrap}
+.nyg-node[data-state="done"]{border-color:rgba(255,216,147,.65);background:rgba(74,52,16,.4)}
+.nyg-node[data-state="done"] .nyg-node-dot{background:#ffd98a;border-color:#ffe9bd;box-shadow:0 0 12px rgba(255,217,138,.85)}
+.nyg-node[data-state="done"] .nyg-node-state{color:#ffd98a}
+.nyg-node[data-state="next"]{border-color:rgba(158,217,255,.75);background:rgba(16,48,86,.55)}
+.nyg-node[data-state="next"] .nyg-node-dot{background:#9ed9ff;border-color:#dff2ff;box-shadow:0 0 12px rgba(158,217,255,.9)}
+.nyg-node[data-state="next"] .nyg-node-state{color:#9ed9ff;font-weight:600}
+@keyframes nyg-next-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+.nyg-node[data-state="next"] .nyg-node-dot{animation:nyg-next-pulse 1.4s ease-in-out infinite}
+
+/* action buttons */
+.nyg-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+.nyg-action-btn{
+  appearance:none;cursor:pointer;border-radius:99px;padding:9px 18px;
+  border:1px solid rgba(255,217,138,.55);color:#ffe9bd;
+  background:linear-gradient(135deg,rgba(92,64,18,.55),rgba(40,30,70,.55));
+  font-size:13px;font-family:inherit;transition:transform .15s,box-shadow .15s;
+}
+.nyg-action-btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(255,190,98,.25)}
+.nyg-action-btn[aria-pressed="true"]{background:linear-gradient(135deg,rgba(146,102,26,.75),rgba(64,44,110,.7));color:#fff}
+.region-actions{justify-content:flex-start;margin-top:12px}
+
+/* confetti + region stars */
+.nyg-confetti{position:fixed;inset:0;z-index:80;pointer-events:none}
+.nyg-stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+
+@media (max-width:640px){
+  .nyg-relay{padding:14px 12px 12px;border-radius:16px}
+  .nyg-relay-nodes{grid-template-columns:repeat(4,1fr);gap:7px}
+  .nyg-node strong{font-size:12px}
+  .nyg-node small{font-size:9px}
+  .city-greeting strong{font-size:12px}
+  .nyg-action-btn{padding:9px 14px;font-size:12px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .global-clock-card.is-celebrated,
+  body.is-crossed .region-time-card,
+  .nyg-node[data-state="next"] .nyg-node-dot{animation:none}
+  .nyg-relay-fill{transition:none}
+  .nyg-action-btn{transition:none}
+}
